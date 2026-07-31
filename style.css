@@ -1,0 +1,1315 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+      overflow:hidden;
+    padding-top: 95px;
+
+}
+
+
+/* PRELOADER */
+
+#preloader{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999999;
+    transition:1s;
+}
+
+.loader-box{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+.loading-circle{
+    width:16px;
+    height:16px;
+    border:2px solid white;
+    border-radius:50%;
+}
+
+.progress{
+    width:200px;
+    height:4px;
+    background:#333;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:white;
+}
+
+/* WEBSITE */
+
+#website{
+    opacity:0;
+    transition:1s;
+}
+
+
+#header{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:110px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 70px;
+
+    background:#fff;
+    z-index:999;
+    transition:.4s ease;
+}
+
+/* LOGO */
+
+#header .logo img{
+    width:140px;
+    transition:.4s;
+   /* bottom: 20px; */
+}
+
+/* BUTTON */
+
+.register-btn{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:16px 28px;
+
+    background:#2d0b73;
+    color:#fff;
+
+    text-decoration:none;
+    border-radius:8px;
+
+    font-size:17px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.register-btn span{
+    font-size:20px;
+    
+}
+
+
+/* STICKY */
+
+#header.sticky{
+
+    position:fixed;
+
+    height:75px;
+   background-color:#040c46;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+#header.sticky .logo img{
+
+    width:95px;
+
+}
+
+
+
+#header.sticky .register-btn{
+    background-color: white;
+    color: #030a42;
+}
+
+
+
+/* ================= HERO SECTION ================= */
+
+.hero-section{
+    width:100%;
+    min-height:850px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+    background:linear-gradient(#030a42,#71449d);
+    overflow:hidden;
+    position:relative;
+}
+
+/* ================= LEFT ================= */
+
+.hero-left{
+    width:32%;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:64px;
+    line-height:1.15;
+    color:#FFD38A;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.hero-content p{
+    color:#fff;
+    font-size:28px;
+    letter-spacing:2px;
+    margin-bottom:45px;
+}
+
+/* EVENT CARD */
+
+.event-card{
+    width:480px;
+    background:#FFD89D;
+    border-radius:60px;
+    padding:22px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:3px solid #F5C978;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.event-left,
+.event-right{
+    display:flex;
+    flex-direction:column;
+}
+
+.event-left h3,
+.event-right h3{
+    color:#1b1560;
+    font-size:28px;
+    font-weight:700;
+}
+
+.event-left span,
+.event-right span{
+    color:#3d3d3d;
+    margin-top:8px;
+    font-size:18px;
+}
+
+.divider{
+    width:2px;
+    height:70px;
+    background:#cfa55f;
+}
+
+/* ================= IMAGE GALLERY ================= */
+
+.hero-gallery{
+    width:34%;
+    height:760px;
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    overflow:hidden;
+}
+
+.gallery-column{
+    width:180px;
+    overflow:hidden;
+}
+
+.gallery-track{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.gallery-track img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:100px;
+    display:block;
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+/* different heights */
+
+.gallery-track img:nth-child(2n){
+    height:330px;
+}
+
+.gallery-track img:nth-child(3n){
+    height:280px;
+}
+
+/* ANIMATION */
+
+.column-one .gallery-track{
+    animation:scrollUp 16s linear infinite;
+}
+
+.column-three .gallery-track{
+    animation:scrollUp 18s linear infinite;
+}
+
+.column-two .gallery-track{
+    animation:middleMove 18s linear infinite;
+}
+
+/* ================= FORM ================= */
+
+.hero-form{
+    width:28%;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.form-box{
+    width:100%;
+    max-width:430px;
+    background:rgba(67,24,109,.75);
+    backdrop-filter:blur(10px);
+    border-radius:22px;
+    padding:35px;
+}
+
+.form-box h2{
+    color:#fff;
+    font-size:46px;
+    margin-bottom:30px;
+}
+
+.form-box form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.form-box input,
+.form-box textarea{
+
+    width:100%;
+    border:none;
+    outline:none;
+    padding:18px 20px;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    font-size:18px;
+    border-radius:10px;
+}
+
+.form-box textarea{
+    height:120px;
+    resize:none;
+}
+
+.form-box input::placeholder,
+.form-box textarea::placeholder{
+    color:#ddd;
+}
+
+/* BUTTON */
+
+.submit-btn{
+    display:flex;
+    align-items:center;
+    border:none;
+    cursor:pointer;
+    overflow:hidden;
+    padding:0;
+    background:transparent;
+}
+
+.arrow{
+    width:60px;
+    height:60px;
+    background:#fff;
+    color:#32156f;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:20px;
+    transition:.4s;
+}
+
+.arrow i{
+    transition:.4s;
+}
+
+.btn-text{
+    width:180px;
+    height:60px;
+
+    background:#4d278c;
+    color:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:18px;
+    font-weight:700;
+
+    border:2px solid #fff;
+    transition:.4s;
+}
+
+/* Hover Effect */
+
+.submit-btn.active .arrow{
+    background:#4d278c;
+    color:#fff;
+}
+
+.submit-btn.active .btn-text{
+    background:#fff;
+    color:#4d278c;
+}
+
+.submit-btn.active .arrow i{
+    animation:arrowMove .45s ease;
+}
+
+
+
+@keyframes arrowMove{
+
+    0%{
+        transform:translateY(-20px);
+        opacity:0;
+    }
+
+    100%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+}
+/* ================= ANIMATION ================= */
+
+@keyframes scrollUp{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-50%);
+    }
+
+}
+
+@keyframes middleMove{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    55%{
+        transform:translateY(-50%);
+    }
+
+    75%{
+        transform:translateY(-50%);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .hero-section{
+        flex-direction:column;
+        gap:50px;
+    }
+
+    .hero-left,
+    .hero-gallery,
+    .hero-form{
+        width:100%;
+    }
+
+    .event-card{
+        width:100%;
+    }
+
+    .hero-gallery{
+        justify-content:center;
+    }
+
+    .hero-form{
+        justify-content:center;
+    }
+
+}
+
+
+.achievement-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    margin-bottom:80px;
+    flex-wrap:wrap;
+}
+
+.achievement-card{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.laurel{
+    width:80px;
+    height:150px;
+    object-fit:contain;
+}
+
+.achievement-text{
+    text-align:center;
+    color:#1B1B63;
+}
+
+.achievement-text h3{
+    margin:0;
+    font-size:22px;
+    font-weight:400;
+    line-height:1.3;
+}
+
+.achievement-text span{
+    font-size:42px;
+    font-weight:700;
+}
+
+
+/*  participating-schools logos */
+.participating-schools{
+    width:100%;
+    padding:80px 70px;
+    background:#fff;
+}
+
+.participating-title{
+    text-align:center;
+    font-size:46px;
+    font-weight:700;
+    color:#26145b;
+    margin:70px 0 50px;
+}
+
+.school-logo-grid{
+    width:1200px;             
+    margin:0 auto;            
+
+    display:grid;
+    grid-template-rows:repeat(2,130px); 
+    grid-auto-flow:column;              
+    grid-auto-columns:180px;            
+
+    gap:25px;
+
+    overflow-x:scroll;       
+    overflow-y:hidden;
+
+    scrollbar-width:none;    
+    -ms-overflow-style:none;   
+}
+
+.school-logo-grid::-webkit-scrollbar{
+    display:none;             
+}
+
+.school-logo-card{
+    width:180px;
+    height:130px;
+    border:1px solid #ececec;
+    border-radius:12px;
+    background:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.school-logo-card img{
+    max-width:80%;
+    max-height:80%;
+    object-fit:contain;
+}
+/* ================= SCHOOL SECTION ================= */
+
+.school-section{
+    width:100%;
+    background:#fff;
+    padding:90px 0;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    font-size:52px;
+    font-weight:700;
+    color:#2d2169;
+    margin-bottom:60px;
+}
+
+.school-cards{
+    display:flex;
+    justify-content:space-between;
+    gap:22px;
+}
+
+.school-card{
+    flex:1;
+    height:450px;
+    border-radius:22px;
+    overflow:hidden;
+    position:relative;
+    cursor:pointer;
+}
+
+.school-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  
+    object-position:top;
+}
+
+
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.85),
+        rgba(0,0,0,.15),
+        transparent
+    );
+}
+
+.card-content{
+    position:absolute;
+    left:24px;
+    right:24px;
+    bottom:26px;
+    color:#fff;
+    z-index:2;
+}
+
+.card-content h3{
+    font-size:31px;
+    line-height:1.2;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.card-content p{
+    font-size:22px;
+    line-height:1.5;
+    color:#f4f4f4;
+}
+
+
+
+/* ================= SECTION 2 ================= */
+
+.section2{
+    width:100%;
+    background:#3f1168;
+    padding:25px 0 0;
+}
+
+.container2{
+    width:100%;
+    height:640px;
+    display:flex;
+    overflow:hidden;
+    position:relative;
+}
+
+/* LEFT SIDE */
+
+.banner-content{
+    width:50%;
+    background:linear-gradient(to right,#ead8ff 0%,#e7d3ff 70%,rgba(234,216,255,0.65) 100%);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:90px;
+    z-index:2;
+}
+
+.banner-content h4{
+    font-size:28px;
+    color:#8853d7;
+    font-style:italic;
+    font-weight:500;
+    margin-bottom:18px;
+}
+
+.banner-content h1{
+    font-size:68px;
+    line-height:1.15;
+    color:#2b1b63;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.banner-content p{
+    font-size:28px;
+    color:#8853d7;
+    font-style:italic;
+    margin-bottom:45px;
+}
+
+/* BUTTON */
+
+.schedule-btn{
+    width:250px;
+    height:60px;
+    border:2px solid #2b1b63;
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    overflow:hidden;
+}
+
+.schedule-btn .icon{
+    width:60px;
+    height:100%;
+    background:#2b1b63;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+}
+
+.schedule-btn span:last-child{
+    flex:1;
+    text-align:center;
+    color:#2b1b63;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+/* RIGHT IMAGE */
+
+.banner{
+    width:50%;
+    position:relative;
+}
+
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* LIGHT FADE EFFECT */
+
+.banner::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:220px;
+    height:100%;
+    background:linear-gradient(to right,#ead8ff 0%,rgba(234,216,255,0) 100%);
+}
+
+
+
+/* CURVE SECTION */
+
+.curve-section{
+    background: linear-gradient(180deg,#502e73,#030a42);
+    padding: 70px 0 120px;
+    border-bottom-left-radius: 50% 18%;
+    border-bottom-right-radius: 50% 18%;
+    overflow: hidden;
+}
+
+.curve-section h2{
+    color: #fff;
+    text-align: center;
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   CARD CONTAINER
+========================= */
+
+.card-container{
+    display: flex;
+    gap: 18px;
+    padding: 0 70px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.card-container::-webkit-scrollbar{
+    display: none;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    max-width: 500px;
+    height: 380px;
+
+    background: linear-gradient(90deg,#e6d3ff,#eadcf8);
+
+    border: 2px solid #4d2d77;
+    border-radius: 22px;
+
+    padding:  30px;
+
+    flex-shrink: 0;
+}
+
+.card-icon{
+    font-size: 60px;
+    color: #8d4ed8;
+    margin-bottom: 30px;
+}
+
+.card h3{
+    font-size: 22px;
+    color: #2d2158;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.card p{
+    color: #403863;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   SLIDER BUTTONS
+========================= */
+
+.slider-btns{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.slider-btns button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider-btns button:hover{
+    background: white;
+    color: #0b104e;
+}
+
+.slider-btns .active{
+    background: white;
+    color: #0b104e;
+}
+
+.Whitespace{
+    background: white;
+     height: 90px;
+}
+
+/* FOOTER */
+
+/* ================= FOOTER ================= */
+
+footer{
+    background: linear-gradient(180deg,#61239e,#030a42);
+    height:300px;
+    padding:40px 70px;
+    color:#fff;
+    display:flex;
+    align-items:center;
+}
+
+.footer-container{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:50px;
+}
+
+/* Logo */
+
+.footer-logo{
+    width:120px;
+}
+
+.footer-logo img{
+    width:100%;
+    display:block;
+}
+
+/* Contact Boxes */
+
+.footer-box{
+    width:260px;
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+}
+
+.footer-box i{
+    width:55px;
+    height:55px;
+    flex-shrink:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#d8c4ff;
+    color:#61239e;
+    border-radius:12px;
+    font-size:24px;
+}
+
+.footer-box h3{
+    font-size:22px;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.footer-box p{
+    font-size:16px;
+    line-height:1.6;
+    color:#f2f2f2;
+}
+
+/* Social */
+
+.footer-social{
+    width:220px;
+}
+
+.footer-social h3{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.icons{
+    display:flex;
+    gap:15px;
+}
+
+.icons a{
+    width:48px;
+    height:48px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#d8c4ff;
+    color:#61239e;
+    border-radius:12px;
+
+    text-decoration:none;
+    font-size:20px;
+    transition:.3s;
+}
+
+.icons a:hover{
+    background:#fff;
+    transform:translateY(-4px);
+}
+
+/* Copyright */
+
+.copyright{
+    background:#fff;
+    text-align:center;
+    padding:16px;
+    color:#16144d;
+    font-size:16px;
+    font-weight:500;
+}
+
+
+
+
+
+/* MediaQuery */
+
+/* ===============================
+   992px
+=================================*/
+@media (max-width:992px){
+
+#header{
+    padding:0 30px;
+}
+
+.hero-section{
+    flex-direction:column;
+    text-align:center;
+    padding:60px 30px;
+    min-height:auto;
+}
+
+.hero-left,
+.hero-gallery,
+.hero-form{
+    width:100%;
+}
+
+.hero-gallery{
+    height:500px;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:48px;
+}
+
+.hero-content p{
+    font-size:22px;
+}
+
+.event-card{
+    width:100%;
+    max-width:600px;
+    margin:auto;
+}
+
+.form-box{
+    max-width:600px;
+    margin:auto;
+}
+
+/* Achievement */
+
+.achievement-section{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+/* Participating */
+
+.participating-schools{
+    padding:60px 20px;
+}
+
+.participating-title{
+    font-size:38px;
+}
+
+.school-logo-grid{
+    width:100%;
+}
+
+/* School cards */
+
+.school-cards{
+    flex-wrap:wrap;
+}
+
+.school-card{
+    flex:0 0 calc(50% - 15px);
+}
+
+/* Banner */
+
+.container2{
+    flex-direction:column;
+    height:auto;
+}
+
+.banner-content,
+.banner{
+    width:100%;
+}
+
+.banner-content{
+    padding:60px 40px;
+}
+
+.banner-content h1{
+    font-size:48px;
+}
+
+/* Cards */
+
+.card-container{
+    padding:0 30px;
+}
+
+/* Footer */
+
+.footer-container{
+    flex-wrap:wrap;
+    justify-content:center;
+    text-align:center;
+}
+
+}
+
+@media (max-width:768px){
+
+#header{
+    height:80px;
+    padding:0 20px;
+}
+
+#header .logo img{
+    width:95px;
+}
+
+.register-btn{
+    padding:12px 18px;
+    font-size:14px;
+}
+
+.hero-section{
+    padding:40px 20px;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.hero-gallery{
+    display:none;
+}
+
+.event-card{
+    flex-direction:column;
+    gap:20px;
+    border-radius:25px;
+}
+
+.divider{
+    width:100%;
+    height:2px;
+}
+
+.form-box h2{
+    font-size:34px;
+}
+
+/* Achievement */
+
+.achievement-section{
+    grid-template-columns:1fr;
+}
+
+.laurel{
+    width:60px;
+    height:110px;
+}
+
+.achievement-text span{
+    font-size:34px;
+}
+
+.achievement-text h3{
+    font-size:20px;
+}
+
+/* Participating */
+
+.participating-title{
+    font-size:32px;
+}
+
+.school-logo-card{
+    width:150px;
+    height:110px;
+}
+
+.school-logo-grid{
+    grid-auto-columns:150px;
+}
+
+/* School */
+
+.section-title{
+    font-size:36px;
+}
+
+.school-cards{
+    flex-direction:column;
+}
+
+.school-card{
+    height:350px;
+}
+
+/* Banner */
+
+.banner-content{
+    padding:50px 20px;
+}
+
+.banner-content h1{
+    font-size:38px;
+}
+
+.banner-content h4{
+    font-size:22px;
+}
+
+.banner-content p{
+    font-size:20px;
+}
+
+/* Curve */
+
+.curve-section h2{
+    font-size:36px;
+}
+
+.card{
+    width:320px;
+    height:auto;
+}
+
+.card{
+    padding:25px;
+}
+
+/* Footer */
+
+footer{
+    height:auto;
+    padding:40px 20px;
+}
+
+.footer-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.footer-box{
+    width:100%;
+    justify-content:center;
+}
+
+.footer-social{
+    text-align:center;
+}
+
+.icons{
+    justify-content:center;
+}
+
+}
+
+
+@media (max-width:480px){
+
+.hero-content h1{
+    font-size:30px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.form-box{
+    padding:25px;
+}
+
+.form-box h2{
+    font-size:28px;
+}
+
+.submit-btn{
+    width:100%;
+}
+
+.btn-text{
+    width:100%;
+}
+
+.participating-title,
+.section-title,
+.curve-section h2{
+    font-size:28px;
+}
+
+.banner-content h1{
+    font-size:30px;
+}
+
+.banner-content p{
+    font-size:17px;
+}
+
+.card{
+    width:280px;
+}
+
+.school-logo-grid{
+    grid-auto-columns:120px;
+}
+
+.school-logo-card{
+    width:120px;
+    height:90px;
+}
+
+}
